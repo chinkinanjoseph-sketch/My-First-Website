@@ -1,0 +1,148 @@
+* {
+  color: white;
+  text-decoration: none;
+}
+
+
+body {
+  background-color: black;
+  color: #ffffff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.btn {
+  color: red;
+  background-color: #fff;
+  padding: 0.5rem 1rem;
+  margin: 2rem;
+  border-radius: 10px;
+}
+
+.btn:hover {
+  color: #fff;
+  background-color: red;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 0;
+  margin: 0;
+  align-items: center;
+
+  position: fixed;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+}
+
+#movie_showroom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  background-color: #ffffff;
+  border: 1px solid black;
+  padding: 1rem;
+  min-width: 350px;
+  min-height: 400px;
+  border-radius: 20px;
+}
+
+.card_details h2 {
+  color: black;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
+.card_details p {
+  color: black;
+  text-align: center;
+}
+.card_actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.card_watchlist {
+  background: red;
+  color: black;
+
+  padding: 1rem 2rem;
+  border-radius: 30px;
+}
+
+.card_image {
+  border-radius: 20px;
+  object-fit: cover;
+}
+
+.card_watchlist:hover {
+  color:red;
+  background-color:black;
+}
+ul {
+  display: flex;
+  gap: 0.5rem;
+}
+
+ul li {
+  list-style: none;
+}
+
+main {
+  min-height: 100vh;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background: linear-gradient(rgba(0, 0, 0, 1), rgba(0, 0, 0, 0.3)),
+    url(./background-image.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+main h1 {
+  margin: 0;
+  font-size: 4rem;
+}
+
+main p {
+  width: 50%;
+  font-size: 1.3rem;
+}
+@media screen and (max-width: 600px) {
+  #movie_showroom {
+    background: red;
+  }
+  
+  nav>ul {
+    display: none;
+  }
+}
+
+footer {
+  background: #000;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  border-top: 1px solid white;
+}
